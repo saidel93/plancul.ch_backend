@@ -1,4 +1,5 @@
 import blockContent from './objects/blockContent'
+import seoContent from './objects/seoContent'
 import settings from './settings'
 import uiTexts from './uiTexts'
 import translations from './translations'
@@ -8,4 +9,4 @@ import profile from './profile'
 import blog from './blog'
 import lead from './lead'
 
-export const schemaTypes = [blockContent, settings, uiTexts, translations, ville, categorie, profile, blog, lead]
+export const schemaTypes = [blockContent, seoContent, settings, uiTexts, translations, ville, categorie, profile, blog, lead]
