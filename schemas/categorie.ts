@@ -20,10 +20,20 @@ export default defineType({
     defineField({ name: 'emoji', title: 'Emoji', type: 'string', group: 'base' }),
     defineField({ name: 'description', title: 'Description courte', type: 'text', rows: 2, group: 'base' }),
     defineField({
-      name: 'topContent', title: '⬆️ Texte au-dessus des profils', type: 'text', rows: 6, group: 'content',
+      name: 'topBlocks', title: '⬆️ Texte au-dessus des profils (éditeur)', type: 'seoContent', group: 'content',
+      description: 'Éditeur riche : boutons H1, H2, H3 et lien. Affiché avant la liste des profils.',
     }),
     defineField({
-      name: 'bottomContent', title: '⬇️ Texte sous les profils', type: 'text', rows: 10, group: 'content',
+      name: 'bottomBlocks', title: '⬇️ Texte sous les profils (éditeur)', type: 'seoContent', group: 'content',
+      description: 'Éditeur riche : boutons H1, H2, H3 et lien. Affiché en bas de la page de la catégorie.',
+    }),
+    defineField({
+      name: 'topContent', title: 'Ancien texte au-dessus (sauvegarde, ne plus modifier)', type: 'text', rows: 6, group: 'content',
+      description: 'Sauvegarde de l’ancien texte. Utilisé seulement si le nouveau champ est vide.',
+    }),
+    defineField({
+      name: 'bottomContent', title: 'Ancien texte sous (sauvegarde, ne plus modifier)', type: 'text', rows: 10, group: 'content',
+      description: 'Sauvegarde de l’ancien texte. Utilisé seulement si le nouveau champ est vide.',
     }),
     defineField({
       name: 'seoTitle', title: '🔍 Titre SEO', type: 'string', group: 'seo', validation: (r) => r.max(70),
