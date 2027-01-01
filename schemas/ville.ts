@@ -18,12 +18,20 @@ export default defineType({
       validation: (r) => r.required(),
     }),
     defineField({
-      name: 'topContent', title: '⬆️ Texte au-dessus des profils', type: 'text', rows: 6, group: 'content',
-      description: 'Optionnel. Introduction courte, affichée avant la liste des profils.',
+      name: 'topBlocks', title: '⬆️ Texte au-dessus des profils (éditeur)', type: 'seoContent', group: 'content',
+      description: 'Éditeur riche : boutons H1, H2, H3 et lien. Affiché avant la liste des profils.',
     }),
     defineField({
-      name: 'bottomContent', title: '⬇️ Texte sous les profils', type: 'text', rows: 10, group: 'content',
-      description: 'Optionnel. Texte SEO affiché en bas de la page de la ville.',
+      name: 'bottomBlocks', title: '⬇️ Texte sous les profils (éditeur)', type: 'seoContent', group: 'content',
+      description: 'Éditeur riche : boutons H1, H2, H3 et lien. Affiché en bas de la page de la ville.',
+    }),
+    defineField({
+      name: 'topContent', title: 'Ancien texte au-dessus (sauvegarde, ne plus modifier)', type: 'text', rows: 6, group: 'content',
+      description: 'Sauvegarde de l’ancien texte. Utilisé seulement si le nouveau champ est vide.',
+    }),
+    defineField({
+      name: 'bottomContent', title: 'Ancien texte sous (sauvegarde, ne plus modifier)', type: 'text', rows: 10, group: 'content',
+      description: 'Sauvegarde de l’ancien texte. Utilisé seulement si le nouveau champ est vide.',
     }),
     defineField({
       name: 'seoTitle', title: '🔍 Titre SEO', type: 'string', group: 'seo',
